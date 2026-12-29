@@ -52,7 +52,7 @@ const Footer2 = () => {
             target='_blank'
             rel='noreferrer'
           >
-            <i className='fa-brands fa-x-twitter' id='fa-brands fa-x-twitter' />
+            <i className='fa fa-twitter' id='fa fa-twitter' />
           </a>
           <a
             href='https://www.instagram.com/purring_merchandise'

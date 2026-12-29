@@ -29,8 +29,7 @@
 .header {
   min-height: 100vh;
   width: 100%;
-  background-image:
-    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
     url('./images/Bg.jpg');
   background-position: center;
   background-size: cover;
@@ -352,12 +351,6 @@ nav {
   cursor: pointer;
   padding: 0.05rem 0;
 }
-.icons a .fa-brands {
-  color: #f44336;
-  margin: 0 0.8125rem;
-  cursor: pointer;
-  padding: 0.05rem 0;
-}
 .footer hr {
   margin: 8rem 3rem 1rem 3rem;
 }
@@ -373,8 +366,7 @@ nav {
 .sub-header {
   height: 50vh;
   width: 100;
-  background-image:
-    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
     url('./images/Nav.png');
   background-position: center;
   background-size: cover;
