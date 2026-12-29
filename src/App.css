@@ -351,6 +351,13 @@ nav {
   cursor: pointer;
   padding: 0.05rem 0;
 }
+/* Example selector — keep your existing class name */
+.icon a .fa-twitter::before {
+  content: "\e61b"; /* Replaces old \f099 bird icon */
+  font-family: "Font Awesome 6 Brands"; /* Updates from Font Awesome 5 Brands */
+  font-weight: 400; /* Required for brand icons */
+  display: inline-block;
+}
 .footer hr {
   margin: 8rem 3rem 1rem 3rem;
 }
