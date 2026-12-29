@@ -29,7 +29,8 @@
 .header {
   min-height: 100vh;
   width: 100%;
-  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+  background-image:
+    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
     url('./images/Bg.jpg');
   background-position: center;
   background-size: cover;
@@ -351,13 +352,6 @@ nav {
   cursor: pointer;
   padding: 0.05rem 0;
 }
-/* Example selector — keep your existing class name */
-.icon a .fa-twitter::before {
-  content: "\e61b"; /* Replaces old \f099 bird icon */
-  font-family: "Font Awesome 6 Brands"; /* Updates from Font Awesome 5 Brands */
-  font-weight: 400; /* Required for brand icons */
-  display: inline-block;
-}
 .footer hr {
   margin: 8rem 3rem 1rem 3rem;
 }
@@ -373,7 +367,8 @@ nav {
 .sub-header {
   height: 50vh;
   width: 100;
-  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+  background-image:
+    linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
     url('./images/Nav.png');
   background-position: center;
   background-size: cover;
