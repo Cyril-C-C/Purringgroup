@@ -197,7 +197,7 @@ const Services = () => {
           <br />
           <br />
           Within our reach, sound investment in social sectors: health,
-          education, housing, poverty eradication, etc. is the goal. This is
+          education, housing, poverty eradication (PPP - social protection), etc. is the goal. This is
           because we really care...
         </p>
 

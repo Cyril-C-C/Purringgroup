@@ -52,7 +52,7 @@ const Footer2 = () => {
             target='_blank'
             rel='noreferrer'
           >
-            <i className='fa fa-twitter' id='fa fa-twitter' />
+            <i className='fa-brands fa-x-twitter' id='fa-brands fa-x-twitter' />
           </a>
           <a
             href='https://www.instagram.com/purring_merchandise'
@@ -66,7 +66,7 @@ const Footer2 = () => {
       <hr />
       <span>
         <i class='fa fa-copyright' id='fa fa-copyright' />
-        Copyright 2021 - 2026 Purring. All Rights Reserved.
+        Copyright 2021 - 2027 Purring. All Rights Reserved.
       </span>
       <a href='/PrivatePolicy'>
         <span>Privacy Policy</span>
